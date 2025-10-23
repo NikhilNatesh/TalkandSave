@@ -1,0 +1,7 @@
+{
+  "name": "Talk&Save",
+  "description": "An intelligent expense tracker that allows you to log your daily spending through simple voice commands. Get smart insights, view interactive charts, and manage your budget effortlessly.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
